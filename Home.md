@@ -1,4 +1,4 @@
-- [홈]
+- [홈](https://github.com/nick0726/NeuroearsTest/wiki)
 
 * [기획](https://github.com/nick0726/NeuroearsTest/Requirements)
   * [Requirements](https://github.com/nick0726/NeuroearsTest/wiki/Requirements)
